@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahmoud Nasr | AI Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0a0a12;color:#fff;scroll-behavior:smooth;}
+header{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 10%;background:#0a0a12;z-index:1000;border-bottom:1px solid #1a1a1a;}
+header h1{color:#00eaff;font-size:24px;}
+nav a{margin-left:25px;color:white;transition:0.3s;}
+nav a:hover{color:#00eaff;}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:120px 10%;flex-wrap:wrap;}
+.hero img{width:280px;border-radius:12px;box-shadow:0 0 40px rgba(0,234,255,0.25);transition:0.3s;}
+.hero img:hover{transform:scale(1.05);}
+.hero h2{font-size:44px;}
+.hero span{color:#00eaff;}
+.hero p{margin-top:15px;color:#aaa;max-width:520px;line-height:1.6;}
+.section{padding:100px 10%;}
+.section h2{font-size:34px;margin-bottom:35px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+.card{background:#111;padding:25px;border-radius:14px;border:1px solid #1f1f1f;transition:0.3s;}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 25px rgba(0,234,255,0.2);}
+.skill{text-align:center;background:#111;padding:22px;border-radius:10px;border:1px solid #1f1f1f;transition:0.3s;}
+.skill:hover{transform:scale(1.05);box-shadow:0 0 20px rgba(0,234,255,0.3);}
+.projects{display:grid;gap:50px;}
+.project{background:#111;padding:30px;border-radius:14px;border:1px solid #1f1f1f;}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:18px;margin-top:20px;}
+.gallery img{width:100%;height:90px;object-fit:cover;border-radius:10px;cursor:pointer;border:2px solid #1f1f1f;box-shadow:0 0 12px rgba(0,0,0,0.8);transition:0.3s;}
+.gallery img:hover{transform:scale(1.08);border:2px solid #00eaff;box-shadow:0 0 18px rgba(0,234,255,0.6);}
+.contact{display:flex;flex-direction:column;align-items:center;gap:18px;}
+.contact button{background:#00eaff;border:none;padding:12px 22px;border-radius:8px;cursor:pointer;font-weight:600;transition:0.3s;}
+.contact button:hover{transform:scale(1.05);}
+footer{text-align:center;padding:30px;background:#111;margin-top:40px;color:#888;}
+#lightbox{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);display:none;justify-content:center;align-items:center;z-index:2000;}
+#lightbox img{max-width:90%;max-height:90%;border-radius:12px;}
+#lightbox span{position:absolute;top:30px;right:40px;font-size:40px;color:white;cursor:pointer;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Mahmoud Nasr</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Hi, I'm <span>Mahmoud Nasr</span></h2>
+<p>
+Artificial Intelligence student focused on building intelligent systems and modern digital products. 
+I enjoy combining data engineering, machine learning, and clean UI design to create practical solutions.
+</p>
+</div>
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/mahmoud.jpg.jpeg" alt="Mahmoud Nasr">
+</section>
+
+<section id="about" class="section">
+<h2>About</h2>
+<p>
+I am an Artificial Intelligence student at the Egyptian Russian University with a strong passion for technology, innovation, and problem solving. 
+My interests focus on artificial intelligence systems, data engineering pipelines, and developing intelligent applications that transform raw data into meaningful insights.
+</p>
+<br>
+<p>
+I continuously work on improving my technical skills in Python, SQL, machine learning, and modern web technologies. 
+My goal is to build smart solutions that combine data, design, and technology to create impactful digital products.
+</p>
+</section>
+
+<section id="education" class="section">
+<h2>Education</h2>
+<div class="grid">
+<div class="card">
+<h3>Egyptian Russian University</h3>
+<p>Bachelor of Artificial Intelligence</p>
+<p>2023 - 2027</p>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section">
+<h2>Skills</h2>
+<div class="grid">
+<div class="skill">Python</div>
+<div class="skill">SQL</div>
+<div class="skill">Data Engineering</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">UI Design</div>
+<div class="skill">Web Development</div>
+</div>
+</section>
+
+<section id="experience" class="section">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>Freelance UI Designer</h3>
+<p>
+Designed modern mobile application interfaces and dashboards focusing on user experience and clean layouts. 
+Worked with clients to deliver prototypes and final designs that matched their brand and vision.
+</p>
+</div>
+<div class="card">
+<h3>Data Projects</h3>
+<p>
+Worked on data analysis projects involving data cleaning, database design, and visualization to extract useful insights from complex datasets. 
+Built ETL pipelines and collaborated with teams to implement data-driven solutions. 
+Created automated reports and dashboards for stakeholders.
+</p>
+</div>
+</div>
+</section>
+
+<section id="services" class="section">
+<h2>Services</h2>
+<div class="grid">
+<div class="card">
+<h3>UI Design</h3>
+<p>Designing modern mobile app interfaces using clean and user-friendly layouts.</p>
+</div>
+<div class="card">
+<h3>Dashboard Design</h3>
+<p>Creating professional admin dashboards for businesses and applications.</p>
+</div>
+<div class="card">
+<h3>Website Development</h3>
+<p>Building responsive modern websites using HTML, CSS, and JavaScript.</p>
+</div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<h2>Projects</h2>
+<div class="projects">
+<div class="project">
+<h3>Fashion App UI</h3>
+<div class="gallery">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_01.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_02.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_03.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_04.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_05.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_06.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_07.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_08.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_09.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_10.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_11.jpg.png" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project1_12.jpg.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+<div class="project">
+<h3>Website Project</h3>
+<div class="gallery">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project2_01.jpg.jpeg" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project2_02.jpg.jpeg" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project2_03.jpg.jpeg" onclick="openLightbox(this.src)">
+<img src="https://raw.githubusercontent.com/mahmohddnasrnasr-glitch/Portfolio_MN/main/project2_04.jpg.jpeg" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="section contact">
+<h2>Contact</h2>
+<button onclick="window.location.href='mailto:mahmohddnasrnasr@gmail.com'">Email</button>
+<button onclick="window.open('https://wa.me/201203320790','_blank')">WhatsApp</button>
+<button onclick="window.open('https://github.com/mahmohddnasrnasr-glitch','_blank')">GitHub</button>
+</section>
+
+<footer>© 2026 Mahmoud Nasr</footer>
+
+<div id="lightbox" onclick="closeLightbox()">
+<span>&times;</span>
+<img id="lightbox-img">
+</div>
+
+<script>
+function openLightbox(src){
+  document.getElementById("lightbox").style.display="flex";
+  document.getElementById("lightbox-img").src=src;
+}
+function closeLightbox(){
+  document.getElementById("lightbox").style.display="none";
+}
+</script>
+
+</body>
+</html>
