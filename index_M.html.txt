@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDN | AI Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0a0a12;color:#fff;scroll-behavior:smooth;}
+a{text-decoration:none;}
+header{position:fixed;top:0;width:100%;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:20px 10%;background:rgba(10,10,18,0.95);transition:0.3s;}
+header h1{color:#00eaff;font-weight:600;display:flex;align-items:center;gap:10px;font-size:24px;}
+header h1 img{width:32px;height:32px;}
+nav a{margin-left:25px;color:#fff;font-weight:500;transition:0.3s;}
+nav a:hover{color:#00eaff;}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:120px 10%;flex-wrap:wrap;}
+.hero img{width:300px;border-radius:20px;box-shadow:0 0 40px #00eaff50;cursor:pointer;transition:0.3s;}
+.hero img:hover{transform:scale(1.05);}
+.hero h2{font-size:46px;}
+.hero span{color:#00eaff;}
+.hero p{margin-top:15px;color:#aaa;line-height:1.6;max-width:500px;}
+.btn{display:inline-block;margin-top:25px;background:#00eaff;color:#000;padding:12px 26px;border-radius:10px;font-weight:600;transition:0.3s;}
+.btn:hover{transform:scale(1.05);}
+.section{padding:100px 10%;}
+.section h2{font-size:36px;margin-bottom:40px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+.card{background:#111;padding:25px;border-radius:15px;transition:.3s;}
+.card:hover{transform:translateY(-5px);box-shadow:0 0 25px #00eaff40;}
+.skill{text-align:center;padding:25px;background:#111;border-radius:12px;transition:0.3s;}
+.skill:hover{transform:scale(1.05);box-shadow:0 0 20px #00eaff30;}
+.projects{display:grid;gap:50px;}
+.project{background:#111;padding:30px;border-radius:15px;}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:20px;}
+.gallery img{width:100%;border-radius:12px;transition:.3s;cursor:pointer;object-fit:contain;}
+.gallery img:hover{transform:scale(1.05);}
+.cta{background:#111;text-align:center;padding:70px;border-radius:15px;margin:50px 0;}
+.cta h2{margin-bottom:20px;}
+.contact{text-align:center;display:flex;flex-direction:column;gap:20px;align-items:center;}
+.contact button{background:#00eaff;color:#000;padding:12px 20px;border:none;border-radius:8px;font-weight:600;cursor:pointer;transition:0.3s;}
+.contact button:hover{background:#00d4ff;transform:scale(1.05);}
+footer{text-align:center;padding:30px;background:#111;color:#888;margin-top:40px;border-top:1px solid #222;}
+/* Lightbox */
+#lightbox{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);display:none;justify-content:center;align-items:center;z-index:2000;}
+#lightbox img{max-width:90%;max-height:90%;border-radius:12px;object-fit:contain;}
+#lightbox span{position:absolute;top:20px;right:30px;color:white;font-size:40px;cursor:pointer;}
+@keyframes fadeIn{0%{opacity:0;}100%{opacity:1;}}
+</style>
+</head>
+<body>
+
+<header id="navbar">
+<h1><img src="images/logo.png" alt="Logo"> MDN</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Hello I'm <span>Mahmoud</span></h2>
+<p>AI student at Egyptian Russian University, passionate about Artificial Intelligence, Data Engineering, and creating modern digital solutions.</p>
+<a class="btn" href="cv/Mahmoud_Desouky_CV.pdf" download>Download CV</a>
+</div>
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/mahmoud.jpg.jpeg?raw=true">
+</section>
+
+<section id="about" class="section">
+<h2>About</h2>
+<p>Artificial Intelligence student with strong interest in AI systems, data engineering pipelines, and UI design. I enjoy building practical applications using Python, SQL, and modern web technologies.</p>
+</section>
+
+<section id="education" class="section">
+<h2>Education</h2>
+<div class="grid">
+<div class="card">
+<h3>Egyptian Russian University</h3>
+<p>Bachelor of Artificial Intelligence</p>
+<p>2023 - 2027</p>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section">
+<h2>Skills</h2>
+<div class="grid">
+<div class="skill">Python</div>
+<div class="skill">SQL</div>
+<div class="skill">Data Engineering</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">UI Design</div>
+<div class="skill">Web Development</div>
+</div>
+</section>
+
+<section id="experience" class="section">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card"><h3>Freelance UI Designer</h3><p>Designing modern mobile interfaces and dashboards.</p></div>
+<div class="card"><h3>Data Projects</h3><p>Working on data analysis and database projects.</p></div>
+</div>
+</section>
+
+<section id="services" class="section">
+<h2>Services</h2>
+<div class="grid">
+<div class="card"><h3>UI Design</h3><p>Mobile app UI design using modern UX principles.</p></div>
+<div class="card"><h3>Dashboard Design</h3><p>Professional admin dashboard design.</p></div>
+<div class="card"><h3>Website Development</h3><p>Responsive modern websites.</p></div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<h2>Projects</h2>
+<div class="projects">
+<div class="project">
+<h3>Fashion App UI</h3>
+<div class="gallery">
+
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_01.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_02.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_03.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_04.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_05.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_06.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_07.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_08.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_09.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_10.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_11.jpg.png?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project1_12.jpg.png?raw=true">
+
+</div>
+</div>
+<div class="project">
+<h3>Wepsite Project</h3>
+<div class="gallery">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project2_01.jpg.jpeg?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project2_02.jpg.jpeg?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project2_03.jpg.jpeg?raw=true">
+<img src="https://github.com/mahmohddnasrnasr-glitch/Portfolio_MN/blob/main/project2_04.jpg.jpeg?raw=true">
+</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Achievements</h2>
+<div class="grid">
+<div class="card"><p>Designed multiple mobile applications.</p></div>
+<div class="card"><p>Completed AI and data analysis projects.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Testimonials</h2>
+<div class="grid">
+<div class="card"><p>"Professional work and great design quality."</p></div>
+<div class="card"><p>"Delivered project on time with excellent UI."</p></div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Let's Work Together</h2>
+<p>Available for freelance work and collaborations</p>
+<a class="btn" href="#contact">Hire Me</a>
+</section>
+
+<section id="contact" class="section contact">
+<h2>Contact</h2>
+<button onclick="window.location.href='mailto:mahmohddnasrnasr@gmail.com'">Email</button>
+<button onclick="window.open('https://wa.me/201203320790','_blank')">WhatsApp</button>
+<button onclick="window.open('https://github.com/mahmohddnasrnasr-glitch','_blank')">GitHub</button>
+<button onclick="window.open('https://linkedin.com/in/','_blank')">LinkedIn</button>
+</section>
+
+<footer>© 2026 MDN</footer>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+<span>&times;</span>
+<img id="lightbox-img" src="">
+</div>
+
+<script>
+function openLightbox(src){
+  document.getElementById('lightbox').style.display='flex';
+  document.getElementById('lightbox-img').src=src;
+}
+function closeLightbox(){
+  document.getElementById('lightbox').style.display='none';
+}
+
+// Navbar scroll effect
+window.addEventListener('scroll', function(){
+  if(window.scrollY>50){
+    document.getElementById('navbar').style.background='rgba(10,10,18,1)';
+  }else{
+    document.getElementById('navbar').style.background='rgba(10,10,18,0.95)';
+  }
+});
+</script>
+
+</body>
+</html>
